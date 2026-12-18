@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets and generated data
+creditcard.csv
+processed/*.csv
+
+# Keep the small demo sample in GitHub
+!processed/sample_transactions.csv
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
