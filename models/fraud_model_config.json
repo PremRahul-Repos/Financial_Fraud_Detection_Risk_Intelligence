@@ -1,0 +1,9 @@
+{
+    "model_name": "Random Forest",
+    "threshold": 0.15,
+    "risk_bands": {
+        "low": "Below 0.05",
+        "medium": "0.05 to below 0.15",
+        "high": "0.15 and above"
+    }
+}
